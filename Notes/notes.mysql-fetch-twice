@@ -1,0 +1,10 @@
+$row = $pdo->query("SELECT id, name FROM u")->fetch();        // default FETCH_BOTH
+// keys: id, 0, name, 1   — each column appears twice
+$row = $pdo->query("SELECT id, name FROM u")->fetch(PDO::FETCH_ASSOC);
+// keys: id, name   - once each
+Verified: the default fetch returned keys id, 0, name, 1 (every column duplicated under a numeric index), while FETCH_ASSOC returned just id, name. For a single row this is trivial. But for a result set of thousands of rows with many columns, FETCH_BOTH roughly doubles the memory the result consumes — all of it in the numeric duplicates you almost never use. The fix is to set the default fetch mode once, at connection time, to FETCH_ASSOC:
+
+$pdo = new PDO($dsn, $user, $pass, [
+    PDO::ATTR_ERRMODE         => PDO::ERRMODE_EXCEPTION,
+    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+]);

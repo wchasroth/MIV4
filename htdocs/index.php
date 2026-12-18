@@ -34,7 +34,7 @@ $voterLog = new VoterLog($pdo, $logger, $env->get('addressHashSalt'), $lang);
 $voterLog->write($sessionId, 'H', $codes, $address);
 
 if ($address !== "") {
-   header("Location: endorsed.php");
+   header("Location: index2.php");
    exit();
 }
 

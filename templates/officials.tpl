@@ -14,6 +14,7 @@
 {include file="inc-topbar.tpl"}
 
 <div class="darkBlueText pageText unindentList" style="margin-top: 0.8ex;">
+{$ui->get('pg-official-hdr')}
 
 {include file="inc-official-block.tpl" block="0natl"  title="{$ui->get('pg-official-natl')}" rows=$blocks['0natl']}
 {include file="inc-official-block.tpl" block="1state" title="{$ui->get('pg-official-state')}"    rows=$blocks['1state']}

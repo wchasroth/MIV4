@@ -30,6 +30,7 @@
 
          <table cellspacing="0" cellpadding="0" style="margin-right: 7px; margin-top: -4px;">
          <tr valign='top'>
+<!--
             <td>
                <div style="width: 37px; height: 37px;  background-image: url('IMG/blue-circle-dark.png'); position: relative;">
                   <div style="position: relative; left: 5px; top: 10px; font-size: 16px; color: white;"
@@ -39,6 +40,7 @@
                </div>
             </td>
             <td>&nbsp;&nbsp;</td>
+-->
             <td>
                <div id='hamburgerMenu' style="position: absolute; display: none; z-index: 10; left: -4.5em; top: 2.5em;">
                   <table class="hamburgerTable" cellpadding='0' cellspacing='0'>
